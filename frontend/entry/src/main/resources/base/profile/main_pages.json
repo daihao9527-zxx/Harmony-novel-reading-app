@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/LoginPage",
+    "pages/RegisterPage",
+    "pages/MainPage",
+    "pages/AdminPage",
+    "pages/BookDetailPage",
+    "pages/ChapterPage",
+    "pages/CategoryPage",
+    "pages/AdminBookReviewPage",
+    "pages/AuthorBooksPage",
+    "pages/AuthorWorkspacePage",
+    "pages/AddChapterPage",
+    "pages/AddBookPage",
+    "pages/EditBookPage",
+    "pages/EditChapterPage",
+    "pages/CommentPage"
+  ]
+}
